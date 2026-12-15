@@ -1,4 +1,4 @@
-# The Polite Scraper
+# The Polite Scraper - Web Scrapping 
 
 A small scraping pipeline for Books to Scrape. It fetches catalogue pages, extracts book details, cleans the data, validates it, stores it as JSON, and writes a report of every run.
 
